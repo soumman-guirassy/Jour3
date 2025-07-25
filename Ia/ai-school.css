@@ -1,0 +1,68 @@
+@import url(https://laplateforme.io/wp-content/uploads/2022/05/montage-categorie-ia-2-scaled.webp
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  color: #2c2c2c;
+}
+
+.hero {
+  display: flex;
+  min-height: 100vh;
+}
+
+.background-image {
+  width: 25%;
+  background-image: url('https://laplateforme.io/wp-content/uploads/2022/05/montage-categorie-ia-2-scaled.webp');
+  background-size: cover;
+  background-position: center;
+}
+
+.content {
+  width: 75%;
+  padding: 50px;
+  background: #fff;
+  overflow: auto;
+}
+
+h1 {
+  color: #4CAF50;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #4CAF50;
+  margin-top: 40px;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: #f1fef3;
+  border-left: 6px solid #4CAF50;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.video-section {
+  margin-top: 50px;
+}
+
+footer {
+  margin-top: 50px;
+  font-size: 14px;
+  color: #888;
+  text-align: center;
+}

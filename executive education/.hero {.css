@@ -1,0 +1,68 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 500px;
+  background-color: #001f3f;
+  overflow: hidden;
+  padding: 60px;
+  color: white;
+}
+
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background-image: url('https://laplateforme.io/wp-content/uploads/2022/12/fond-executive-education.webp');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.25;
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 50%;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+
+x.video-section {
+  position: relative;
+  padding: 40px;
+  text-align: center;
+  background-color: #f4f4f4;
+}
+
+.video-section iframe {
+  width: 80%;
+  height: 450px;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Bouton flottant */
+.floating-btn {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  background-color: #ff6b00;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, background-color 0.3s;
+}
+
+.floating-btn:hover {
+  background-color: #e65a00;
+  transform: scale(1.05);
+}

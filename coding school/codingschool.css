@@ -1,0 +1,73 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 400px;
+  background-color: #001f3f; 
+  overflow: hidden;
+  padding: 60px;
+  color: white;
+}
+
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background-image: url(https://laplateforme.io/wp-content/uploads/2022/09/montage-developer-web.webp);
+  background-size: cover;
+  background-position: center;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 50%;
+}
+
+
+
+
+
+
+
+
+
+
+.hero {
+  background-color: #002F6C;
+  color: white;
+  padding: 100px 20px;
+  background-image: url("coding-background.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.card {
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+button {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
